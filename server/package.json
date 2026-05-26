@@ -2,19 +2,19 @@
   "name": "server",
   "private": true,
   "scripts": {
-    "dev": "tsx watch index.ts"
+    "dev": "npx tsx watch index.ts"
   },
   "dependencies": {
-    "express": "^4.21.0",
     "cors": "^2.8.5",
+    "express": "^4.21.0",
     "gray-matter": "^4.0.3",
     "remark": "^15.0.0",
     "remark-html": "^16.0.0"
   },
   "devDependencies": {
-    "@types/express": "^5.0.0",
     "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
     "@types/node": "^22.0.0",
-    "tsx": "^4.19.0"
+    "tsx": "^4.22.3"
   }
 }
