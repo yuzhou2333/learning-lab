@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import matter from 'gray-matter';
 
-const contentDir = path.join(__dirname, '..', 'content');
+const contentDir = path.join(process.cwd(), 'content');
 
 export interface NoteMeta {
   slug: string;
